@@ -1,0 +1,5 @@
+variant,vocab_size,context_len,n_layers,n_heads,embed_dim,max_iters,n_params,best_iter,best_val_loss,val_loss_per_char,train_minutes
+v1_baseline,8000,64,4,4,128,8000,2856000,7750,4.8372,1.3062,3.7
+v2_vocab4000,4000,64,4,4,128,8000,1828000,7999,4.3186,1.3682,2.8
+v3_ctx128,8000,128,4,4,128,8000,2864192,7999,4.7529,1.2834,7.4
+v4_layers2,8000,64,2,4,128,8000,2460224,7999,4.9805,1.3449,2.9
